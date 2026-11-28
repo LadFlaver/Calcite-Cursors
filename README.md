@@ -4,11 +4,11 @@ Calcite Cursors are a set of cursors created by me (Magpyka) for Linux. The most
 
 ## Calcite Cursors
 
-<img width="768" height="384" alt="Calcite-Preview" src="https://raw.githubusercontent.com/LadFlaver/Calcite-Cursors/refs/heads/main/previews/dark.webp" />
+<img width="672" height="576" alt="Calcite-Preview" src="https://raw.githubusercontent.com/LadFlaver/Calcite-Cursors/refs/heads/main/previews/dark.webp" />
 
 ## Calcite Cursors Light Version
 
-<img width="768" height="384" alt="Calcite-Preview-Light" src="https://raw.githubusercontent.com/LadFlaver/Calcite-Cursors/refs/heads/main/previews/light.webp" />
+<img width="672" height="576" alt="Calcite-Preview-Light" src="https://raw.githubusercontent.com/LadFlaver/Calcite-Cursors/refs/heads/main/previews/light.webp" />
 
 
 # To use
