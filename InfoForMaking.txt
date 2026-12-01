@@ -4,8 +4,9 @@ PNGs are then resized to each resolution using resize script (ImageMagick)
 PNGs are then made into xcursors using the scripts (xcursorgen)
 For Window's cursor formats, xcursors are opened using RealWorldCursor (using the Linux Xcursor Codec plugin) and are exported to Window's formats
 
-Additional Informations:
+Additional Information:
 PNGs should be exported as "page" to preserve image aspect ratios
+Certain vectors were created by making a stoke with a thickness of 39px (no idea why I chose this value) before converting to a path and adding the usual stroke of 17px
 
 "cursorBase" and "circleBas" have drop shadows applied. The following are the drop shadows' properties:
 Blur radius: 2px

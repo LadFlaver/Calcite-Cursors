@@ -1,0 +1,1 @@
+xcursorgen bottom_tee.cursor bottom_tee

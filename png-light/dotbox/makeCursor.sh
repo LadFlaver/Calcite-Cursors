@@ -1,0 +1,1 @@
+xcursorgen dotbox.cursor dotbox

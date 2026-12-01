@@ -1,0 +1,1 @@
+xcursorgen pencil.cursor pencil
